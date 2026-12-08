@@ -3,8 +3,8 @@
 
 # Stephen Corwin &ndash; Senior Frontend Engineer
 - 13+ years of experience as a software engineer in various industries
-- JavaScript enthusiast with a focus on front-end technologies
-- Trained and mentored several front-end engineers
+- JavaScript enthusiast with a focus on frontend technologies
+- Trained and mentored several frontend engineers
 - Published several open-source modules on GitHub and NPM
 - Maintainer of [@react-three/fiber](https://github.com/pmndrs/react-three-fiber/) and its community [discord server](https://discord.gg/poimandres)
 
@@ -15,12 +15,19 @@
 - Methodologies &ndash; Agile, Scrum, Cross-platform Development, Object-Oriented Programming, Functional Programming
 - Automation Software &ndash; Webpack, Jest, Jenkins, GitHub Actions, GitLab Pipelines, Amazon Web Services
 - Graphics Editors &ndash; Figma, Sketch, Balsamiq Mockups, Adobe Illustrator, Adobe Photoshop
+- AI &ndash; Codex, Claude, ChatGPT
 
 ## Education
 **ECPI University, VA Beach, VA**  
 *Bachelor of Science, Simulation and Game Programming: July 2013*  
 
 ## Experience
+**Zoom, San Jose, CA**  
+*Senior Frontend Engineer: February 2026 &ndash; Present*  
+- Developed and maintained features for the interactive Whiteboard product
+- Refactored the Whiteboard's dashboard service which includes both in-meeting and out-of-meeting experiences
+- Leveraged AI to to accelerate development and quickly prototype new features
+
 **Zillow, Seattle, WA**  
 *Senior Software Engineer: March 2021 &ndash; January 2026*  
 - Developed interactive 3D panoramic scene viewer
@@ -52,7 +59,7 @@
 - Collaborated with another consulting agency to communicate design requests and revisions
 
 **Becton Dickinson, Reston VA**  
-*Front-End Engineer: July 2016 &ndash; February 2017 (Short Term Contract)*  
+*FrontEnd Engineer: July 2016 &ndash; February 2017 (Short Term Contract)*  
 - Performed code reviews and provided technical analysis
 - Developed and integrated a medical hybrid application with bluetooth pairing, bluetooth printers, and barcode scanners
 
